@@ -16,7 +16,6 @@ En lugar de quedarse solo en una multiplicación o dispersión infinita, el mode
 
 ## ¿Qué busca este proyecto?
 
-* Formalizar una intuición visual en un marco conceptual claro y coherente.
 * Explorar cómo el equilibrio entre separación y unión puede dar lugar a formas organizadas.
 * Servir como punto de partida para simulaciones, experimentos numéricos y pósteres académicos.
   Nota de Versión y Hoja de Ruta (v1.0 → v2.0)
