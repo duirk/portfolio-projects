@@ -39,7 +39,7 @@ pip install pygame numpy torch safetensors opencv-python
 Ejecuta el script:
 
 ```bash
-python 44.py
+python anales_de_la_ceniza_eterna.py
 ```
 
 1. Haz clic en el botón **CARGAR MP4** en la esquina superior derecha para seleccionar un vídeo `.mp4`.
