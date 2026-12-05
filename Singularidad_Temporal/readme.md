@@ -61,4 +61,4 @@ python 44.py
 ## Notas y limitaciones
 
 * El entrenamiento se ejecuta en el hilo principal dentro del bucle de Pygame (`DISPOSITIVO` usa `cuda` si está disponible, o `cpu` en caso contrario).
-* Los fotogramas se procesan a resolución `64x48` para mantener el entrenamiento ágil en tiempo real[cite: 1].
+* Los fotogramas se procesan a resolución `64x48` para mantener el entrenamiento ágil en tiempo real.
