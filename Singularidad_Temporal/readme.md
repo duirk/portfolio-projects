@@ -1,6 +1,6 @@
 # Matrix 3D + Entrenamiento Torch MP4 (`resultado.safetensors`)
 
-Aplicación interactiva en **Pygame** y **PyTorch** que combina una escena 3D procedural con deformación relativista/singularidad ("Matrix 3D") y el entrenamiento progresivo de una red neuronal implícita sobre los fotogramas de un vídeo `.mp4`, exportando pesos y secuencias a `resultado.safetensors`[cite: 1].
+Aplicación interactiva en **Pygame** y **PyTorch** que combina una escena 3D procedural con deformación relativista/singularidad ("Matrix 3D") y el entrenamiento progresivo de una red neuronal implícita sobre los fotogramas de un vídeo `.mp4`, exportando pesos y secuencias a `resultado.safetensors.
 
 ## Características principales
 
@@ -16,7 +16,7 @@ Aplicación interactiva en **Pygame** y **PyTorch** que combina una escena 3D pr
   * Al completar el entrenamiento, guarda en `resultado.safetensors`:
     * Pesos del modelo (`model.*`)
     * Secuencia reconstruida (`mp4_entrenado`, forma `[N, 3, 48, 64]`)
-    * Secuencia original redimensionada (`mp4_original`, forma `[N, 3, 48, 64]`)[cite: 1]
+    * Secuencia original redimensionada (`mp4_original`, forma `[N, 3, 48, 64]`)
 
 ## Requisitos
 
@@ -26,7 +26,7 @@ Aplicación interactiva en **Pygame** y **PyTorch** que combina una escena 3D pr
 * `torch`
 * `safetensors`
 * `opencv-python` (`cv2`, necesario para cargar archivos `.mp4`)
-* `tk` / `tkinter` (opcional, para el diálogo gráfico de selección de archivo)[cite: 1]
+* `tk` / `tkinter` (opcional, para el diálogo gráfico de selección de archivo)
 
 Instalación de dependencias básicas:
 
@@ -44,7 +44,7 @@ python 44.py
 
 1. Haz clic en el botón **CARGAR MP4** en la esquina superior derecha para seleccionar un vídeo `.mp4`.
 2. Observa en el HUD el progreso de épocas, pérdida (`Loss`) y estado del entrenamiento.
-3. Al finalizar las épocas configuradas, se generará automáticamente `resultado.safetensors` en el directorio de trabajo[cite: 1].
+3. Al finalizar las épocas configuradas, se generará automáticamente `resultado.safetensors` en el directorio de trabajo.
 
 ## Controles
 
@@ -56,7 +56,7 @@ python 44.py
 | **`Q` / `E`** | Rota la cámara a izquierda / derecha (`yaw`) |
 | **`W` / `S`** | Aumenta / disminuye el radio/intensidad `Rs` de la singularidad |
 | **`D` / `A`** | Aumenta / disminuye la velocidad relativista `v/c` |
-| **`R`** | Restablece cámara y parámetros iniciales |[cite: 1]
+| **`R`** | Restablece cámara y parámetros iniciales |
 
 ## Notas y limitaciones
 
