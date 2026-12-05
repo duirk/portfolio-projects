@@ -32,7 +32,7 @@ Instalación de dependencias básicas:
 
 ```bash
 pip install pygame numpy torch safetensors opencv-python
-```[cite: 1]
+```
 
 ## Uso
 
